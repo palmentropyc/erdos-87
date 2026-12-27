@@ -1,0 +1,5 @@
+leaves: 820 pairs (k, omega) with k <= 40, and R(1..5)
+clique: 1252 graphs with 1 to 7 vertices
+algebra: 4000 random parameter sets, extremal points included
+telescope: 372 sequences
+RESULT OK

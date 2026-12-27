@@ -1,0 +1,2 @@
+telescope: 372 sequences
+RESULT FAILURES: 21, first: too many exceptional k: 30 of 60, s=1, theta=1/3

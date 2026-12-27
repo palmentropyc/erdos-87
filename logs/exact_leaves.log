@@ -1,0 +1,2 @@
+leaves: 820 pairs (k, omega) with k <= 40, and R(1..5)
+RESULT FAILURES: 741, first: leaf bound k=3 w=2

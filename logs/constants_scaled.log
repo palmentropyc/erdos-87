@@ -1,0 +1,14 @@
+  true   4 exp(-0.14/e) < 3.7993
+  true   exp(1.0889286191) < 2.9711
+  true   1 - sqrt(2)/3.7993 < 0.6278
+  true   1 - 2/3.7993 < 0.4736
+  true   1 - sqrt(2)/3.546 < 0.6012
+  true   1 - 2/3.546 < 0.4360
+  true   1 - sqrt(2)/2.9711 < 0.5241
+  true   1 - 2/2.9711 < 0.3269
+  true   72 sqrt(2) < 102
+  true   102 sqrt(t) < 1/2 exactly if t < 1/41616
+  FALSE  h(0.0217) < log2(1/(1-0.1))
+  FALSE  h(0.0809) < log2(1/(1-0.25))
+  FALSE  h(0.2938) < log2(1/(1-0.5))
+RESULT FAILURES: 3, first: h(0.0217) < log2(1/(1-0.1))
